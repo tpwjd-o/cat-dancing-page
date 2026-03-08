@@ -1,0 +1,70 @@
+@import '../styles/animations.css';
+
+.stage {
+  position: relative;
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  padding: 2rem;
+  min-height: 360px;
+}
+
+.catWrapper {
+  animation: dance 2s ease-in-out infinite;
+  will-change: transform;
+  cursor: pointer;
+  filter: drop-shadow(0 10px 20px rgba(244, 162, 97, 0.5));
+  transition: filter 0.3s ease;
+}
+
+.catWrapper:hover {
+  filter: drop-shadow(0 15px 30px rgba(244, 162, 97, 0.8));
+}
+
+.catImage {
+  width: 180px;
+  height: auto;
+  display: block;
+}
+
+/* Music notes */
+.notes {
+  position: absolute;
+  top: 10px;
+  left: 0;
+  right: 0;
+  pointer-events: none;
+}
+
+.note {
+  position: absolute;
+  font-size: 1.8rem;
+  color: #ffd700;
+  animation: floatNote 2s ease-out infinite;
+  animation-delay: var(--delay);
+  text-shadow: 0 0 10px rgba(255, 215, 0, 0.8);
+}
+
+.note:nth-child(1) { left: 15%; }
+.note:nth-child(2) { left: 35%; }
+.note:nth-child(3) { left: 60%; }
+.note:nth-child(4) { left: 80%; }
+
+/* Sparkles */
+.sparkles {
+  position: absolute;
+  bottom: 10px;
+  left: 0;
+  right: 0;
+  pointer-events: none;
+}
+
+.sparkle {
+  position: absolute;
+  font-size: 1.2rem;
+  color: #ffd700;
+  animation: sparkle 1.5s ease-in-out infinite;
+  animation-delay: var(--delay);
+  left: var(--x);
+}

@@ -1,0 +1,111 @@
+.controls {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 1.2rem;
+  width: 100%;
+}
+
+/* Play/Pause button */
+.playBtn {
+  display: flex;
+  align-items: center;
+  gap: 0.6rem;
+  padding: 0.8rem 2.5rem;
+  font-size: 1.1rem;
+  font-weight: 700;
+  border: none;
+  border-radius: 50px;
+  cursor: pointer;
+  background: linear-gradient(135deg, #f4a261, #e76f51);
+  color: white;
+  box-shadow: 0 4px 15px rgba(231, 111, 81, 0.4);
+  transition: transform 0.15s ease, box-shadow 0.15s ease, background 0.2s ease;
+  letter-spacing: 0.05em;
+}
+
+.playBtn:hover {
+  transform: translateY(-2px) scale(1.03);
+  box-shadow: 0 6px 25px rgba(231, 111, 81, 0.6);
+}
+
+.playBtn:active {
+  transform: translateY(0) scale(0.98);
+}
+
+.playBtn.playing {
+  background: linear-gradient(135deg, #6b48ff, #a855f7);
+  box-shadow: 0 4px 15px rgba(107, 72, 255, 0.4);
+}
+
+.playBtn.playing:hover {
+  box-shadow: 0 6px 25px rgba(107, 72, 255, 0.6);
+}
+
+.btnIcon {
+  font-size: 1.2rem;
+}
+
+.btnText {
+  font-size: 1rem;
+}
+
+/* Speed controls */
+.speedControl {
+  display: flex;
+  align-items: center;
+  gap: 0.8rem;
+}
+
+.speedLabel {
+  color: rgba(255, 255, 255, 0.7);
+  font-size: 0.9rem;
+  font-weight: 600;
+}
+
+.speedBtns {
+  display: flex;
+  gap: 0.4rem;
+}
+
+.speedBtn {
+  padding: 0.4rem 0.9rem;
+  border: 1.5px solid rgba(255, 255, 255, 0.2);
+  border-radius: 20px;
+  background: rgba(255, 255, 255, 0.05);
+  color: rgba(255, 255, 255, 0.6);
+  font-size: 0.85rem;
+  font-weight: 600;
+  cursor: pointer;
+  transition: all 0.2s ease;
+}
+
+.speedBtn:hover {
+  border-color: rgba(244, 162, 97, 0.6);
+  color: #f4a261;
+  background: rgba(244, 162, 97, 0.1);
+}
+
+.speedBtn.active {
+  border-color: #f4a261;
+  color: #f4a261;
+  background: rgba(244, 162, 97, 0.2);
+  box-shadow: 0 0 10px rgba(244, 162, 97, 0.3);
+}
+
+/* Mobile */
+@media (max-width: 480px) {
+  .playBtn {
+    padding: 0.7rem 2rem;
+    font-size: 1rem;
+  }
+
+  .speedBtns {
+    gap: 0.3rem;
+  }
+
+  .speedBtn {
+    padding: 0.35rem 0.7rem;
+    font-size: 0.8rem;
+  }
+}
